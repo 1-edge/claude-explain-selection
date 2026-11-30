@@ -1,0 +1,6 @@
+{
+  "name": "explain-selection",
+  "version": "0.1.0",
+  "description": "선택한 텍스트를 우클릭해 「자세히 알아보기」를 누르면, 이 세션의 맥락에 맞춘 설명을 옆 패널에 보여줍니다.",
+  "types": "./types/index.d.ts"
+}

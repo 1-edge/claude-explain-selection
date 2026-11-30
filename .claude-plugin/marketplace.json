@@ -1,0 +1,5 @@
+{
+  "name": "claude-explain-selection",
+  "owner": { "name": "1-edge" },
+  "plugins": [{ "name": "explain-selection", "source": "./" }]
+}
